@@ -21,4 +21,8 @@
 # CONDIÇOES IF ELSE KOTLIN
   
    https://github.com/threi085/caderno-java-novo2/blob/main/idade
+
+# CLASSES EM KOTLIN
+ 
+   https://github.com/threi085/caderno-java-novo2/blob/main/carros
  
