@@ -33,4 +33,8 @@
 # METODOS JAVA
 
    https://github.com/threi085/caderno-java-novo2/blob/main/METODOS%20JAVA
+
+# VARIAVEIS BOOLEANA KOTLIN
+
+   https://github.com/threi085/caderno-java-novo2/blob/main/VARIAVEIS%20KT
  
