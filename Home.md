@@ -29,4 +29,8 @@
 # CLASSES EM JAVA
 
    https://github.com/threi085/caderno-java-novo2/blob/main/classe%20java
+
+# METODOS JAVA
+
+   https://github.com/threi085/caderno-java-novo2/blob/main/METODOS%20JAVA
  
