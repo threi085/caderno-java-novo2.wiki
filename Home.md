@@ -5,3 +5,7 @@
             System.out.println("Olá Mundo");
         }
     }
+
+# VARIAVEIS JAVA
+
+   https://github.com/threi085/caderno-java-novo2/blob/main/THIAGO.JAVA
