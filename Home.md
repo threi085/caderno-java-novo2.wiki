@@ -37,4 +37,8 @@
 # VARIAVEIS BOOLEANA KOTLIN
 
    https://github.com/threi085/caderno-java-novo2/blob/main/VARIAVEIS%20KT
+
+# FUNÇOES KOTLIN
+
+   https://github.com/threi085/caderno-java-novo2/blob/main/funcoeskotlin.kt
  
