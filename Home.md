@@ -9,3 +9,7 @@
 # VARIAVEIS JAVA
 
    https://github.com/threi085/caderno-java-novo2/blob/main/THIAGO.JAVA
+
+# OLA KOTLIN
+   
+   https://github.com/threi085/caderno-java-novo2/blob/main/main(2)
