@@ -17,3 +17,8 @@
 # OPERAÇOES MATEMATICAS
 
    https://github.com/threi085/caderno-java-novo2/blob/main/main.kt
+
+# CONDIÇOES IF ELSE KOTLIN
+  
+   https://github.com/threi085/caderno-java-novo2/blob/main/idade
+ 
